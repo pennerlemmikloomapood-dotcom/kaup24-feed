@@ -1,6 +1,312 @@
 <?xml version="1.0" encoding="utf-8"?>
 <products>
   <product>
+    <sku>560919</sku>
+    <ean>5400585129601</ean>
+    <price_lt>5.5</price_lt>
+    <price_after_discount_lt>5.5</price_after_discount_lt>
+    <price_lv>5.5</price_lv>
+    <price_after_discount_lv>5.5</price_after_discount_lv>
+    <price_ee>5.5</price_ee>
+    <price_after_discount_ee>5.5</price_after_discount_ee>
+    <price_fi>5.5</price_fi>
+    <price_after_discount_fi>5.5</price_after_discount_fi>
+    <stock>0</stock>
+    <collection_hours_lt>72</collection_hours_lt>
+    <collection_hours_lv>72</collection_hours_lv>
+    <collection_hours_ee>48</collection_hours_ee>
+    <collection_hours_fi>72</collection_hours_fi>
+  </product>
+  <product>
+    <sku>45134</sku>
+    <ean>5400585008425</ean>
+    <price_lt>4</price_lt>
+    <price_after_discount_lt>4</price_after_discount_lt>
+    <price_lv>4</price_lv>
+    <price_after_discount_lv>4</price_after_discount_lv>
+    <price_ee>4</price_ee>
+    <price_after_discount_ee>4</price_after_discount_ee>
+    <price_fi>4</price_fi>
+    <price_after_discount_fi>4</price_after_discount_fi>
+    <stock>0</stock>
+    <collection_hours_lt>72</collection_hours_lt>
+    <collection_hours_lv>72</collection_hours_lv>
+    <collection_hours_ee>48</collection_hours_ee>
+    <collection_hours_fi>72</collection_hours_fi>
+  </product>
+  <product>
+    <sku>5346110</sku>
+    <ean>5400585010060</ean>
+    <price_lt>13.8</price_lt>
+    <price_after_discount_lt>13.8</price_after_discount_lt>
+    <price_lv>13.8</price_lv>
+    <price_after_discount_lv>13.8</price_after_discount_lv>
+    <price_ee>13.8</price_ee>
+    <price_after_discount_ee>13.8</price_after_discount_ee>
+    <price_fi>13.8</price_fi>
+    <price_after_discount_fi>13.8</price_after_discount_fi>
+    <stock>2</stock>
+    <collection_hours_lt>72</collection_hours_lt>
+    <collection_hours_lv>72</collection_hours_lv>
+    <collection_hours_ee>48</collection_hours_ee>
+    <collection_hours_fi>72</collection_hours_fi>
+  </product>
+  <product>
+    <sku>502105</sku>
+    <ean>5400274574316</ean>
+    <price_lt>3.9</price_lt>
+    <price_after_discount_lt>3.9</price_after_discount_lt>
+    <price_lv>3.9</price_lv>
+    <price_after_discount_lv>3.9</price_after_discount_lv>
+    <price_ee>3.9</price_ee>
+    <price_after_discount_ee>3.9</price_after_discount_ee>
+    <price_fi>3.9</price_fi>
+    <price_after_discount_fi>3.9</price_after_discount_fi>
+    <stock>0</stock>
+    <collection_hours_lt>72</collection_hours_lt>
+    <collection_hours_lv>72</collection_hours_lv>
+    <collection_hours_ee>48</collection_hours_ee>
+    <collection_hours_fi>72</collection_hours_fi>
+  </product>
+  <product>
+    <sku>523672</sku>
+    <ean>5400585236347</ean>
+    <price_lt>4.9</price_lt>
+    <price_after_discount_lt>4.9</price_after_discount_lt>
+    <price_lv>4.9</price_lv>
+    <price_after_discount_lv>4.9</price_after_discount_lv>
+    <price_ee>4.9</price_ee>
+    <price_after_discount_ee>4.9</price_after_discount_ee>
+    <price_fi>4.9</price_fi>
+    <price_after_discount_fi>4.9</price_after_discount_fi>
+    <stock>0</stock>
+    <collection_hours_lt>72</collection_hours_lt>
+    <collection_hours_lv>72</collection_hours_lv>
+    <collection_hours_ee>48</collection_hours_ee>
+    <collection_hours_fi>72</collection_hours_fi>
+  </product>
+  <product>
+    <sku>561510</sku>
+    <ean>035585334158</ean>
+    <price_lt>5.4</price_lt>
+    <price_after_discount_lt>5.4</price_after_discount_lt>
+    <price_lv>5.4</price_lv>
+    <price_after_discount_lv>5.4</price_after_discount_lv>
+    <price_ee>5.4</price_ee>
+    <price_after_discount_ee>5.4</price_after_discount_ee>
+    <price_fi>5.4</price_fi>
+    <price_after_discount_fi>5.4</price_after_discount_fi>
+    <stock>0</stock>
+    <collection_hours_lt>72</collection_hours_lt>
+    <collection_hours_lv>72</collection_hours_lv>
+    <collection_hours_ee>48</collection_hours_ee>
+    <collection_hours_fi>72</collection_hours_fi>
+  </product>
+  <product>
+    <sku>526413</sku>
+    <ean>035585499611</ean>
+    <price_lt>19.9</price_lt>
+    <price_after_discount_lt>19.9</price_after_discount_lt>
+    <price_lv>19.9</price_lv>
+    <price_after_discount_lv>19.9</price_after_discount_lv>
+    <price_ee>19.9</price_ee>
+    <price_after_discount_ee>19.9</price_after_discount_ee>
+    <price_fi>19.9</price_fi>
+    <price_after_discount_fi>19.9</price_after_discount_fi>
+    <stock>4</stock>
+    <collection_hours_lt>72</collection_hours_lt>
+    <collection_hours_lv>72</collection_hours_lv>
+    <collection_hours_ee>48</collection_hours_ee>
+    <collection_hours_fi>72</collection_hours_fi>
+  </product>
+  <product>
+    <sku>526411</sku>
+    <ean>035585499871</ean>
+    <price_lt>18.5</price_lt>
+    <price_after_discount_lt>18.5</price_after_discount_lt>
+    <price_lv>18.5</price_lv>
+    <price_after_discount_lv>18.5</price_after_discount_lv>
+    <price_ee>18.5</price_ee>
+    <price_after_discount_ee>18.5</price_after_discount_ee>
+    <price_fi>18.5</price_fi>
+    <price_after_discount_fi>18.5</price_after_discount_fi>
+    <stock>2</stock>
+    <collection_hours_lt>72</collection_hours_lt>
+    <collection_hours_lv>72</collection_hours_lv>
+    <collection_hours_ee>48</collection_hours_ee>
+    <collection_hours_fi>72</collection_hours_fi>
+  </product>
+  <product>
+    <sku>526412</sku>
+    <ean>035585499888</ean>
+    <price_lt>18.5</price_lt>
+    <price_after_discount_lt>18.5</price_after_discount_lt>
+    <price_lv>18.5</price_lv>
+    <price_after_discount_lv>18.5</price_after_discount_lv>
+    <price_ee>18.5</price_ee>
+    <price_after_discount_ee>18.5</price_after_discount_ee>
+    <price_fi>18.5</price_fi>
+    <price_after_discount_fi>18.5</price_after_discount_fi>
+    <stock>2</stock>
+    <collection_hours_lt>72</collection_hours_lt>
+    <collection_hours_lv>72</collection_hours_lv>
+    <collection_hours_ee>48</collection_hours_ee>
+    <collection_hours_fi>72</collection_hours_fi>
+  </product>
+  <product>
+    <sku>520492</sku>
+    <ean>035585360584</ean>
+    <price_lt>14.5</price_lt>
+    <price_after_discount_lt>14.5</price_after_discount_lt>
+    <price_lv>14.5</price_lv>
+    <price_after_discount_lv>14.5</price_after_discount_lv>
+    <price_ee>14.5</price_ee>
+    <price_after_discount_ee>14.5</price_after_discount_ee>
+    <price_fi>14.5</price_fi>
+    <price_after_discount_fi>14.5</price_after_discount_fi>
+    <stock>1</stock>
+    <collection_hours_lt>72</collection_hours_lt>
+    <collection_hours_lv>72</collection_hours_lv>
+    <collection_hours_ee>48</collection_hours_ee>
+    <collection_hours_fi>72</collection_hours_fi>
+  </product>
+  <product>
+    <sku>82813</sku>
+    <ean>6417679824105</ean>
+    <price_lt>30.4</price_lt>
+    <price_after_discount_lt>30.4</price_after_discount_lt>
+    <price_lv>30.4</price_lv>
+    <price_after_discount_lv>30.4</price_after_discount_lv>
+    <price_ee>30.4</price_ee>
+    <price_after_discount_ee>30.4</price_after_discount_ee>
+    <price_fi>30.4</price_fi>
+    <price_after_discount_fi>30.4</price_after_discount_fi>
+    <stock>0</stock>
+    <collection_hours_lt>72</collection_hours_lt>
+    <collection_hours_lv>72</collection_hours_lv>
+    <collection_hours_ee>48</collection_hours_ee>
+    <collection_hours_fi>72</collection_hours_fi>
+  </product>
+  <product>
+    <sku>82810</sku>
+    <ean>6417679827656</ean>
+    <price_lt>26.4</price_lt>
+    <price_after_discount_lt>26.4</price_after_discount_lt>
+    <price_lv>26.4</price_lv>
+    <price_after_discount_lv>26.4</price_after_discount_lv>
+    <price_ee>26.4</price_ee>
+    <price_after_discount_ee>26.4</price_after_discount_ee>
+    <price_fi>26.4</price_fi>
+    <price_after_discount_fi>26.4</price_after_discount_fi>
+    <stock>0</stock>
+    <collection_hours_lt>72</collection_hours_lt>
+    <collection_hours_lv>72</collection_hours_lv>
+    <collection_hours_ee>48</collection_hours_ee>
+    <collection_hours_fi>72</collection_hours_fi>
+  </product>
+  <product>
+    <sku>86104</sku>
+    <ean>6417679861315</ean>
+    <price_lt>42.8</price_lt>
+    <price_after_discount_lt>42.8</price_after_discount_lt>
+    <price_lv>42.8</price_lv>
+    <price_after_discount_lv>42.8</price_after_discount_lv>
+    <price_ee>42.8</price_ee>
+    <price_after_discount_ee>42.8</price_after_discount_ee>
+    <price_fi>42.8</price_fi>
+    <price_after_discount_fi>42.8</price_after_discount_fi>
+    <stock>0</stock>
+    <collection_hours_lt>72</collection_hours_lt>
+    <collection_hours_lv>72</collection_hours_lv>
+    <collection_hours_ee>48</collection_hours_ee>
+    <collection_hours_fi>72</collection_hours_fi>
+  </product>
+  <product>
+    <sku>82811</sku>
+    <ean>6417679861780</ean>
+    <price_lt>124.7</price_lt>
+    <price_after_discount_lt>124.7</price_after_discount_lt>
+    <price_lv>124.7</price_lv>
+    <price_after_discount_lv>124.7</price_after_discount_lv>
+    <price_ee>124.7</price_ee>
+    <price_after_discount_ee>124.7</price_after_discount_ee>
+    <price_fi>124.7</price_fi>
+    <price_after_discount_fi>124.7</price_after_discount_fi>
+    <stock>0</stock>
+    <collection_hours_lt>72</collection_hours_lt>
+    <collection_hours_lv>72</collection_hours_lv>
+    <collection_hours_ee>48</collection_hours_ee>
+    <collection_hours_fi>72</collection_hours_fi>
+  </product>
+  <product>
+    <sku>82815</sku>
+    <ean>6417679040482</ean>
+    <price_lt>48.9</price_lt>
+    <price_after_discount_lt>48.9</price_after_discount_lt>
+    <price_lv>48.9</price_lv>
+    <price_after_discount_lv>48.9</price_after_discount_lv>
+    <price_ee>48.9</price_ee>
+    <price_after_discount_ee>48.9</price_after_discount_ee>
+    <price_fi>48.9</price_fi>
+    <price_after_discount_fi>48.9</price_after_discount_fi>
+    <stock>0</stock>
+    <collection_hours_lt>72</collection_hours_lt>
+    <collection_hours_lv>72</collection_hours_lv>
+    <collection_hours_ee>48</collection_hours_ee>
+    <collection_hours_fi>72</collection_hours_fi>
+  </product>
+  <product>
+    <sku>5690</sku>
+    <ean>6417679040642</ean>
+    <price_lt>42.9</price_lt>
+    <price_after_discount_lt>42.9</price_after_discount_lt>
+    <price_lv>42.9</price_lv>
+    <price_after_discount_lv>42.9</price_after_discount_lv>
+    <price_ee>42.9</price_ee>
+    <price_after_discount_ee>42.9</price_after_discount_ee>
+    <price_fi>42.9</price_fi>
+    <price_after_discount_fi>42.9</price_after_discount_fi>
+    <stock>0</stock>
+    <collection_hours_lt>72</collection_hours_lt>
+    <collection_hours_lv>72</collection_hours_lv>
+    <collection_hours_ee>48</collection_hours_ee>
+    <collection_hours_fi>72</collection_hours_fi>
+  </product>
+  <product>
+    <sku>4764</sku>
+    <ean>6417679046613</ean>
+    <price_lt>33.9</price_lt>
+    <price_after_discount_lt>33.9</price_after_discount_lt>
+    <price_lv>33.9</price_lv>
+    <price_after_discount_lv>33.9</price_after_discount_lv>
+    <price_ee>33.9</price_ee>
+    <price_after_discount_ee>33.9</price_after_discount_ee>
+    <price_fi>33.9</price_fi>
+    <price_after_discount_fi>33.9</price_after_discount_fi>
+    <stock>0</stock>
+    <collection_hours_lt>72</collection_hours_lt>
+    <collection_hours_lv>72</collection_hours_lv>
+    <collection_hours_ee>48</collection_hours_ee>
+    <collection_hours_fi>72</collection_hours_fi>
+  </product>
+  <product>
+    <sku>4420</sku>
+    <ean>6417679047382</ean>
+    <price_lt>31.5</price_lt>
+    <price_after_discount_lt>31.5</price_after_discount_lt>
+    <price_lv>31.5</price_lv>
+    <price_after_discount_lv>31.5</price_after_discount_lv>
+    <price_ee>31.5</price_ee>
+    <price_after_discount_ee>31.5</price_after_discount_ee>
+    <price_fi>31.5</price_fi>
+    <price_after_discount_fi>31.5</price_after_discount_fi>
+    <stock>0</stock>
+    <collection_hours_lt>72</collection_hours_lt>
+    <collection_hours_lv>72</collection_hours_lv>
+    <collection_hours_ee>48</collection_hours_ee>
+    <collection_hours_fi>72</collection_hours_fi>
+  </product>
+  <product>
     <sku>560583</sku>
     <ean>5400585045130</ean>
     <price_lt>35</price_lt>
@@ -470,7 +776,7 @@
     <price_after_discount_ee>29.9</price_after_discount_ee>
     <price_fi>29.9</price_fi>
     <price_after_discount_fi>29.9</price_after_discount_fi>
-    <stock>10</stock>
+    <stock>9</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
     <collection_hours_ee>48</collection_hours_ee>
@@ -1361,40 +1667,6 @@
     <collection_hours_fi>72</collection_hours_fi>
   </product>
   <product>
-    <sku>82815</sku>
-    <ean>6417679040482</ean>
-    <price_lt>37.9</price_lt>
-    <price_after_discount_lt>37.9</price_after_discount_lt>
-    <price_lv>37.9</price_lv>
-    <price_after_discount_lv>37.9</price_after_discount_lv>
-    <price_ee>37.9</price_ee>
-    <price_after_discount_ee>37.9</price_after_discount_ee>
-    <price_fi>37.9</price_fi>
-    <price_after_discount_fi>37.9</price_after_discount_fi>
-    <stock>0</stock>
-    <collection_hours_lt>72</collection_hours_lt>
-    <collection_hours_lv>72</collection_hours_lv>
-    <collection_hours_ee>48</collection_hours_ee>
-    <collection_hours_fi>72</collection_hours_fi>
-  </product>
-  <product>
-    <sku>5690</sku>
-    <ean>6417679040642</ean>
-    <price_lt>40.9</price_lt>
-    <price_after_discount_lt>40.9</price_after_discount_lt>
-    <price_lv>40.9</price_lv>
-    <price_after_discount_lv>40.9</price_after_discount_lv>
-    <price_ee>40.9</price_ee>
-    <price_after_discount_ee>40.9</price_after_discount_ee>
-    <price_fi>40.9</price_fi>
-    <price_after_discount_fi>40.9</price_after_discount_fi>
-    <stock>1</stock>
-    <collection_hours_lt>72</collection_hours_lt>
-    <collection_hours_lv>72</collection_hours_lv>
-    <collection_hours_ee>48</collection_hours_ee>
-    <collection_hours_fi>72</collection_hours_fi>
-  </product>
-  <product>
     <sku>86109</sku>
     <ean>6417679861339</ean>
     <price_lt>26.9</price_lt>
@@ -1406,23 +1678,6 @@
     <price_fi>26.9</price_fi>
     <price_after_discount_fi>26.9</price_after_discount_fi>
     <stock>3</stock>
-    <collection_hours_lt>72</collection_hours_lt>
-    <collection_hours_lv>72</collection_hours_lv>
-    <collection_hours_ee>48</collection_hours_ee>
-    <collection_hours_fi>72</collection_hours_fi>
-  </product>
-  <product>
-    <sku>82811</sku>
-    <ean>6417679861780</ean>
-    <price_lt>133.9</price_lt>
-    <price_after_discount_lt>133.9</price_after_discount_lt>
-    <price_lv>133.9</price_lv>
-    <price_after_discount_lv>133.9</price_after_discount_lv>
-    <price_ee>133.9</price_ee>
-    <price_after_discount_ee>133.9</price_after_discount_ee>
-    <price_fi>133.9</price_fi>
-    <price_after_discount_fi>133.9</price_after_discount_fi>
-    <stock>0</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
     <collection_hours_ee>48</collection_hours_ee>
@@ -2085,7 +2340,7 @@
     <price_after_discount_ee>89</price_after_discount_ee>
     <price_fi>89</price_fi>
     <price_after_discount_fi>89</price_after_discount_fi>
-    <stock>1</stock>
+    <stock>0</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
     <collection_hours_ee>48</collection_hours_ee>
@@ -2313,23 +2568,6 @@
     <collection_hours_fi>72</collection_hours_fi>
   </product>
   <product>
-    <sku>82813</sku>
-    <ean>6417679824105</ean>
-    <price_lt>26.9</price_lt>
-    <price_after_discount_lt>26.9</price_after_discount_lt>
-    <price_lv>26.9</price_lv>
-    <price_after_discount_lv>26.9</price_after_discount_lv>
-    <price_ee>26.9</price_ee>
-    <price_after_discount_ee>26.9</price_after_discount_ee>
-    <price_fi>26.9</price_fi>
-    <price_after_discount_fi>26.9</price_after_discount_fi>
-    <stock>0</stock>
-    <collection_hours_lt>72</collection_hours_lt>
-    <collection_hours_lv>72</collection_hours_lv>
-    <collection_hours_ee>48</collection_hours_ee>
-    <collection_hours_fi>72</collection_hours_fi>
-  </product>
-  <product>
     <sku>86110</sku>
     <ean>6417679823481</ean>
     <price_lt>39.9</price_lt>
@@ -2340,23 +2578,6 @@
     <price_after_discount_ee>39.9</price_after_discount_ee>
     <price_fi>39.9</price_fi>
     <price_after_discount_fi>39.9</price_after_discount_fi>
-    <stock>0</stock>
-    <collection_hours_lt>72</collection_hours_lt>
-    <collection_hours_lv>72</collection_hours_lv>
-    <collection_hours_ee>48</collection_hours_ee>
-    <collection_hours_fi>72</collection_hours_fi>
-  </product>
-  <product>
-    <sku>86104</sku>
-    <ean>6417679861315</ean>
-    <price_lt>45.9</price_lt>
-    <price_after_discount_lt>45.9</price_after_discount_lt>
-    <price_lv>45.9</price_lv>
-    <price_after_discount_lv>45.9</price_after_discount_lv>
-    <price_ee>45.9</price_ee>
-    <price_after_discount_ee>45.9</price_after_discount_ee>
-    <price_fi>45.9</price_fi>
-    <price_after_discount_fi>45.9</price_after_discount_fi>
     <stock>0</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
@@ -2391,7 +2612,7 @@
     <price_after_discount_ee>39.5</price_after_discount_ee>
     <price_fi>39.5</price_fi>
     <price_after_discount_fi>39.5</price_after_discount_fi>
-    <stock>6</stock>
+    <stock>4</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
     <collection_hours_ee>48</collection_hours_ee>
@@ -2426,40 +2647,6 @@
     <price_fi>16.5</price_fi>
     <price_after_discount_fi>16.5</price_after_discount_fi>
     <stock>3</stock>
-    <collection_hours_lt>72</collection_hours_lt>
-    <collection_hours_lv>72</collection_hours_lv>
-    <collection_hours_ee>48</collection_hours_ee>
-    <collection_hours_fi>72</collection_hours_fi>
-  </product>
-  <product>
-    <sku>526412</sku>
-    <ean>035585499888</ean>
-    <price_lt>18.9</price_lt>
-    <price_after_discount_lt>18.9</price_after_discount_lt>
-    <price_lv>18.9</price_lv>
-    <price_after_discount_lv>18.9</price_after_discount_lv>
-    <price_ee>18.9</price_ee>
-    <price_after_discount_ee>18.9</price_after_discount_ee>
-    <price_fi>18.9</price_fi>
-    <price_after_discount_fi>18.9</price_after_discount_fi>
-    <stock>2</stock>
-    <collection_hours_lt>72</collection_hours_lt>
-    <collection_hours_lv>72</collection_hours_lv>
-    <collection_hours_ee>48</collection_hours_ee>
-    <collection_hours_fi>72</collection_hours_fi>
-  </product>
-  <product>
-    <sku>526411</sku>
-    <ean>035585499871</ean>
-    <price_lt>18.9</price_lt>
-    <price_after_discount_lt>18.9</price_after_discount_lt>
-    <price_lv>18.9</price_lv>
-    <price_after_discount_lv>18.9</price_after_discount_lv>
-    <price_ee>18.9</price_ee>
-    <price_after_discount_ee>18.9</price_after_discount_ee>
-    <price_fi>18.9</price_fi>
-    <price_after_discount_fi>18.9</price_after_discount_fi>
-    <stock>2</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
     <collection_hours_ee>48</collection_hours_ee>
@@ -3037,7 +3224,7 @@
     <price_after_discount_ee>17.9</price_after_discount_ee>
     <price_fi>17.9</price_fi>
     <price_after_discount_fi>17.9</price_after_discount_fi>
-    <stock>7</stock>
+    <stock>6</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
     <collection_hours_ee>48</collection_hours_ee>
@@ -3690,40 +3877,6 @@
     <collection_hours_fi>72</collection_hours_fi>
   </product>
   <product>
-    <sku>82810</sku>
-    <ean>6417679827656</ean>
-    <price_lt>26</price_lt>
-    <price_after_discount_lt>26</price_after_discount_lt>
-    <price_lv>26</price_lv>
-    <price_after_discount_lv>26</price_after_discount_lv>
-    <price_ee>26</price_ee>
-    <price_after_discount_ee>26</price_after_discount_ee>
-    <price_fi>26</price_fi>
-    <price_after_discount_fi>26</price_after_discount_fi>
-    <stock>0</stock>
-    <collection_hours_lt>72</collection_hours_lt>
-    <collection_hours_lv>72</collection_hours_lv>
-    <collection_hours_ee>48</collection_hours_ee>
-    <collection_hours_fi>72</collection_hours_fi>
-  </product>
-  <product>
-    <sku>4420</sku>
-    <ean>6417679047382</ean>
-    <price_lt>29</price_lt>
-    <price_after_discount_lt>29</price_after_discount_lt>
-    <price_lv>29</price_lv>
-    <price_after_discount_lv>29</price_after_discount_lv>
-    <price_ee>29</price_ee>
-    <price_after_discount_ee>29</price_after_discount_ee>
-    <price_fi>29</price_fi>
-    <price_after_discount_fi>29</price_after_discount_fi>
-    <stock>0</stock>
-    <collection_hours_lt>72</collection_hours_lt>
-    <collection_hours_lv>72</collection_hours_lv>
-    <collection_hours_ee>48</collection_hours_ee>
-    <collection_hours_fi>72</collection_hours_fi>
-  </product>
-  <product>
     <sku>4786</sku>
     <ean>6417679046330</ean>
     <price_lt>26.9</price_lt>
@@ -3735,23 +3888,6 @@
     <price_fi>26.9</price_fi>
     <price_after_discount_fi>26.9</price_after_discount_fi>
     <stock>12</stock>
-    <collection_hours_lt>72</collection_hours_lt>
-    <collection_hours_lv>72</collection_hours_lv>
-    <collection_hours_ee>48</collection_hours_ee>
-    <collection_hours_fi>72</collection_hours_fi>
-  </product>
-  <product>
-    <sku>4764</sku>
-    <ean>6417679046613</ean>
-    <price_lt>32.9</price_lt>
-    <price_after_discount_lt>32.9</price_after_discount_lt>
-    <price_lv>32.9</price_lv>
-    <price_after_discount_lv>32.9</price_after_discount_lv>
-    <price_ee>32.9</price_ee>
-    <price_after_discount_ee>32.9</price_after_discount_ee>
-    <price_fi>32.9</price_fi>
-    <price_after_discount_fi>32.9</price_after_discount_fi>
-    <stock>0</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
     <collection_hours_ee>48</collection_hours_ee>
@@ -3853,40 +3989,6 @@
     <price_after_discount_ee>3.9</price_after_discount_ee>
     <price_fi>3.9</price_fi>
     <price_after_discount_fi>3.9</price_after_discount_fi>
-    <stock>0</stock>
-    <collection_hours_lt>72</collection_hours_lt>
-    <collection_hours_lv>72</collection_hours_lv>
-    <collection_hours_ee>48</collection_hours_ee>
-    <collection_hours_fi>72</collection_hours_fi>
-  </product>
-  <product>
-    <sku>520492</sku>
-    <ean>035585360584</ean>
-    <price_lt>14.9</price_lt>
-    <price_after_discount_lt>14.9</price_after_discount_lt>
-    <price_lv>14.9</price_lv>
-    <price_after_discount_lv>14.9</price_after_discount_lv>
-    <price_ee>14.9</price_ee>
-    <price_after_discount_ee>14.9</price_after_discount_ee>
-    <price_fi>14.9</price_fi>
-    <price_after_discount_fi>14.9</price_after_discount_fi>
-    <stock>1</stock>
-    <collection_hours_lt>72</collection_hours_lt>
-    <collection_hours_lv>72</collection_hours_lv>
-    <collection_hours_ee>48</collection_hours_ee>
-    <collection_hours_fi>72</collection_hours_fi>
-  </product>
-  <product>
-    <sku>561510</sku>
-    <ean>035585334158</ean>
-    <price_lt>5.9</price_lt>
-    <price_after_discount_lt>5.9</price_after_discount_lt>
-    <price_lv>5.9</price_lv>
-    <price_after_discount_lv>5.9</price_after_discount_lv>
-    <price_ee>5.9</price_ee>
-    <price_after_discount_ee>5.9</price_after_discount_ee>
-    <price_fi>5.9</price_fi>
-    <price_after_discount_fi>5.9</price_after_discount_fi>
     <stock>0</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
@@ -4058,23 +4160,6 @@
     <price_fi>2.6</price_fi>
     <price_after_discount_fi>2.6</price_after_discount_fi>
     <stock>0</stock>
-    <collection_hours_lt>72</collection_hours_lt>
-    <collection_hours_lv>72</collection_hours_lv>
-    <collection_hours_ee>48</collection_hours_ee>
-    <collection_hours_fi>72</collection_hours_fi>
-  </product>
-  <product>
-    <sku>526413</sku>
-    <ean>035585499611</ean>
-    <price_lt>20.5</price_lt>
-    <price_after_discount_lt>20.5</price_after_discount_lt>
-    <price_lv>20.5</price_lv>
-    <price_after_discount_lv>20.5</price_after_discount_lv>
-    <price_ee>20.5</price_ee>
-    <price_after_discount_ee>20.5</price_after_discount_ee>
-    <price_fi>20.5</price_fi>
-    <price_after_discount_fi>20.5</price_after_discount_fi>
-    <stock>4</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
     <collection_hours_ee>48</collection_hours_ee>
@@ -6386,7 +6471,7 @@
     <price_after_discount_ee>93</price_after_discount_ee>
     <price_fi>93</price_fi>
     <price_after_discount_fi>93</price_after_discount_fi>
-    <stock>25</stock>
+    <stock>65</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
     <collection_hours_ee>48</collection_hours_ee>
@@ -6403,7 +6488,7 @@
     <price_after_discount_ee>23</price_after_discount_ee>
     <price_fi>23</price_fi>
     <price_after_discount_fi>23</price_after_discount_fi>
-    <stock>31</stock>
+    <stock>30</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
     <collection_hours_ee>48</collection_hours_ee>
@@ -6420,7 +6505,7 @@
     <price_after_discount_ee>94</price_after_discount_ee>
     <price_fi>94</price_fi>
     <price_after_discount_fi>94</price_after_discount_fi>
-    <stock>29</stock>
+    <stock>27</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
     <collection_hours_ee>48</collection_hours_ee>
@@ -6454,7 +6539,7 @@
     <price_after_discount_ee>89</price_after_discount_ee>
     <price_fi>89</price_fi>
     <price_after_discount_fi>89</price_after_discount_fi>
-    <stock>25</stock>
+    <stock>24</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
     <collection_hours_ee>48</collection_hours_ee>
@@ -7678,7 +7763,7 @@
     <price_after_discount_ee>78</price_after_discount_ee>
     <price_fi>78</price_fi>
     <price_after_discount_fi>78</price_after_discount_fi>
-    <stock>21</stock>
+    <stock>20</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
     <collection_hours_ee>48</collection_hours_ee>
@@ -7729,7 +7814,7 @@
     <price_after_discount_ee>94</price_after_discount_ee>
     <price_fi>94</price_fi>
     <price_after_discount_fi>94</price_after_discount_fi>
-    <stock>35</stock>
+    <stock>34</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
     <collection_hours_ee>48</collection_hours_ee>
@@ -8035,7 +8120,7 @@
     <price_after_discount_ee>85</price_after_discount_ee>
     <price_fi>85</price_fi>
     <price_after_discount_fi>85</price_after_discount_fi>
-    <stock>7</stock>
+    <stock>6</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
     <collection_hours_ee>48</collection_hours_ee>
@@ -9565,7 +9650,7 @@
     <price_after_discount_ee>24</price_after_discount_ee>
     <price_fi>24</price_fi>
     <price_after_discount_fi>24</price_after_discount_fi>
-    <stock>1</stock>
+    <stock>0</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
     <collection_hours_ee>48</collection_hours_ee>
@@ -12404,7 +12489,7 @@
     <price_after_discount_ee>31</price_after_discount_ee>
     <price_fi>31</price_fi>
     <price_after_discount_fi>31</price_after_discount_fi>
-    <stock>10</stock>
+    <stock>9</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
     <collection_hours_ee>48</collection_hours_ee>
@@ -14597,7 +14682,7 @@
     <price_after_discount_ee>12</price_after_discount_ee>
     <price_fi>12</price_fi>
     <price_after_discount_fi>12</price_after_discount_fi>
-    <stock>8</stock>
+    <stock>7</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
     <collection_hours_ee>48</collection_hours_ee>
@@ -15430,7 +15515,7 @@
     <price_after_discount_ee>14</price_after_discount_ee>
     <price_fi>14</price_fi>
     <price_after_discount_fi>14</price_after_discount_fi>
-    <stock>2</stock>
+    <stock>1</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
     <collection_hours_ee>48</collection_hours_ee>
@@ -17545,23 +17630,6 @@
     <collection_hours_fi>72</collection_hours_fi>
   </product>
   <product>
-    <sku>523672</sku>
-    <ean>5400585236347</ean>
-    <price_lt>4.9</price_lt>
-    <price_after_discount_lt>4.9</price_after_discount_lt>
-    <price_lv>4.9</price_lv>
-    <price_after_discount_lv>4.9</price_after_discount_lv>
-    <price_ee>4.9</price_ee>
-    <price_after_discount_ee>4.9</price_after_discount_ee>
-    <price_fi>4.9</price_fi>
-    <price_after_discount_fi>4.9</price_after_discount_fi>
-    <stock>0</stock>
-    <collection_hours_lt>72</collection_hours_lt>
-    <collection_hours_lv>72</collection_hours_lv>
-    <collection_hours_ee>48</collection_hours_ee>
-    <collection_hours_fi>72</collection_hours_fi>
-  </product>
-  <product>
     <sku>523268</sku>
     <ean>5400585228380</ean>
     <price_lt>4.5</price_lt>
@@ -17810,7 +17878,7 @@
     <price_after_discount_ee>11</price_after_discount_ee>
     <price_fi>11</price_fi>
     <price_after_discount_fi>11</price_after_discount_fi>
-    <stock>1</stock>
+    <stock>0</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
     <collection_hours_ee>48</collection_hours_ee>
@@ -18014,23 +18082,6 @@
     <price_after_discount_ee>8.5</price_after_discount_ee>
     <price_fi>8.5</price_fi>
     <price_after_discount_fi>8.5</price_after_discount_fi>
-    <stock>0</stock>
-    <collection_hours_lt>72</collection_hours_lt>
-    <collection_hours_lv>72</collection_hours_lv>
-    <collection_hours_ee>48</collection_hours_ee>
-    <collection_hours_fi>72</collection_hours_fi>
-  </product>
-  <product>
-    <sku>561488</sku>
-    <ean>5400585291285</ean>
-    <price_lt>4</price_lt>
-    <price_after_discount_lt>4</price_after_discount_lt>
-    <price_lv>4</price_lv>
-    <price_after_discount_lv>4</price_after_discount_lv>
-    <price_ee>4</price_ee>
-    <price_after_discount_ee>4</price_after_discount_ee>
-    <price_fi>4</price_fi>
-    <price_after_discount_fi>4</price_after_discount_fi>
     <stock>0</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
@@ -18633,23 +18684,6 @@
     <collection_hours_fi>72</collection_hours_fi>
   </product>
   <product>
-    <sku>561417</sku>
-    <ean>5400585273526</ean>
-    <price_lt>14.9</price_lt>
-    <price_after_discount_lt>14.9</price_after_discount_lt>
-    <price_lv>14.9</price_lv>
-    <price_after_discount_lv>14.9</price_after_discount_lv>
-    <price_ee>14.9</price_ee>
-    <price_after_discount_ee>14.9</price_after_discount_ee>
-    <price_fi>14.9</price_fi>
-    <price_after_discount_fi>14.9</price_after_discount_fi>
-    <stock>0</stock>
-    <collection_hours_lt>72</collection_hours_lt>
-    <collection_hours_lv>72</collection_hours_lv>
-    <collection_hours_ee>48</collection_hours_ee>
-    <collection_hours_fi>72</collection_hours_fi>
-  </product>
-  <product>
     <sku>561518</sku>
     <ean>5400585253313</ean>
     <price_lt>4</price_lt>
@@ -19024,23 +19058,6 @@
     <collection_hours_fi>72</collection_hours_fi>
   </product>
   <product>
-    <sku>521768</sku>
-    <ean>5400585196047</ean>
-    <price_lt>1.5</price_lt>
-    <price_after_discount_lt>1.5</price_after_discount_lt>
-    <price_lv>1.5</price_lv>
-    <price_after_discount_lv>1.5</price_after_discount_lv>
-    <price_ee>1.5</price_ee>
-    <price_after_discount_ee>1.5</price_after_discount_ee>
-    <price_fi>1.5</price_fi>
-    <price_after_discount_fi>1.5</price_after_discount_fi>
-    <stock>0</stock>
-    <collection_hours_lt>72</collection_hours_lt>
-    <collection_hours_lv>72</collection_hours_lv>
-    <collection_hours_ee>48</collection_hours_ee>
-    <collection_hours_fi>72</collection_hours_fi>
-  </product>
-  <product>
     <sku>518647</sku>
     <ean>5400585093674</ean>
     <price_lt>6.5</price_lt>
@@ -19262,23 +19279,6 @@
     <collection_hours_fi>72</collection_hours_fi>
   </product>
   <product>
-    <sku>502105</sku>
-    <ean>5400274574316</ean>
-    <price_lt>3.9</price_lt>
-    <price_after_discount_lt>3.9</price_after_discount_lt>
-    <price_lv>3.9</price_lv>
-    <price_after_discount_lv>3.9</price_after_discount_lv>
-    <price_ee>3.9</price_ee>
-    <price_after_discount_ee>3.9</price_after_discount_ee>
-    <price_fi>3.9</price_fi>
-    <price_after_discount_fi>3.9</price_after_discount_fi>
-    <stock>0</stock>
-    <collection_hours_lt>72</collection_hours_lt>
-    <collection_hours_lv>72</collection_hours_lv>
-    <collection_hours_ee>48</collection_hours_ee>
-    <collection_hours_fi>72</collection_hours_fi>
-  </product>
-  <product>
     <sku>519654</sku>
     <ean>5400585122886</ean>
     <price_lt>8</price_lt>
@@ -19340,7 +19340,7 @@
     <price_after_discount_ee>20</price_after_discount_ee>
     <price_fi>20</price_fi>
     <price_after_discount_fi>20</price_after_discount_fi>
-    <stock>71</stock>
+    <stock>66</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
     <collection_hours_ee>48</collection_hours_ee>
@@ -20843,23 +20843,6 @@
     <collection_hours_fi>72</collection_hours_fi>
   </product>
   <product>
-    <sku>560919</sku>
-    <ean>5400585129601</ean>
-    <price_lt>5.5</price_lt>
-    <price_after_discount_lt>5.5</price_after_discount_lt>
-    <price_lv>5.5</price_lv>
-    <price_after_discount_lv>5.5</price_after_discount_lv>
-    <price_ee>5.5</price_ee>
-    <price_after_discount_ee>5.5</price_after_discount_ee>
-    <price_fi>5.5</price_fi>
-    <price_after_discount_fi>5.5</price_after_discount_fi>
-    <stock>0</stock>
-    <collection_hours_lt>72</collection_hours_lt>
-    <collection_hours_lv>72</collection_hours_lv>
-    <collection_hours_ee>48</collection_hours_ee>
-    <collection_hours_fi>72</collection_hours_fi>
-  </product>
-  <product>
     <sku>519546</sku>
     <ean>5400585117615</ean>
     <price_lt>23</price_lt>
@@ -21270,23 +21253,6 @@
   <product>
     <sku>560595</sku>
     <ean>5400585045826</ean>
-    <price_lt>4.5</price_lt>
-    <price_after_discount_lt>4.5</price_after_discount_lt>
-    <price_lv>4.5</price_lv>
-    <price_after_discount_lv>4.5</price_after_discount_lv>
-    <price_ee>4.5</price_ee>
-    <price_after_discount_ee>4.5</price_after_discount_ee>
-    <price_fi>4.5</price_fi>
-    <price_after_discount_fi>4.5</price_after_discount_fi>
-    <stock>0</stock>
-    <collection_hours_lt>72</collection_hours_lt>
-    <collection_hours_lv>72</collection_hours_lv>
-    <collection_hours_ee>48</collection_hours_ee>
-    <collection_hours_fi>72</collection_hours_fi>
-  </product>
-  <product>
-    <sku>45134</sku>
-    <ean>5400585008425</ean>
     <price_lt>4.5</price_lt>
     <price_after_discount_lt>4.5</price_after_discount_lt>
     <price_lv>4.5</price_lv>
@@ -23778,23 +23744,6 @@
     <price_fi>12.5</price_fi>
     <price_after_discount_fi>12.5</price_after_discount_fi>
     <stock>1</stock>
-    <collection_hours_lt>72</collection_hours_lt>
-    <collection_hours_lv>72</collection_hours_lv>
-    <collection_hours_ee>48</collection_hours_ee>
-    <collection_hours_fi>72</collection_hours_fi>
-  </product>
-  <product>
-    <sku>5346110</sku>
-    <ean>5400585010060</ean>
-    <price_lt>14</price_lt>
-    <price_after_discount_lt>14</price_after_discount_lt>
-    <price_lv>14</price_lv>
-    <price_after_discount_lv>14</price_after_discount_lv>
-    <price_ee>14</price_ee>
-    <price_after_discount_ee>14</price_after_discount_ee>
-    <price_fi>14</price_fi>
-    <price_after_discount_fi>14</price_after_discount_fi>
-    <stock>2</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
     <collection_hours_ee>48</collection_hours_ee>
