@@ -1,6 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <products>
   <product>
+    <sku>6490</sku>
+    <ean>4823089361062</ean>
+    <price_lt>25.9</price_lt>
+    <price_after_discount_lt>25.9</price_after_discount_lt>
+    <price_lv>25.9</price_lv>
+    <price_after_discount_lv>25.9</price_after_discount_lv>
+    <price_ee>25.9</price_ee>
+    <price_after_discount_ee>25.9</price_after_discount_ee>
+    <price_fi>25.9</price_fi>
+    <price_after_discount_fi>25.9</price_after_discount_fi>
+    <stock>0</stock>
+    <collection_hours_lt>72</collection_hours_lt>
+    <collection_hours_lv>72</collection_hours_lv>
+    <collection_hours_ee>48</collection_hours_ee>
+    <collection_hours_fi>72</collection_hours_fi>
+  </product>
+  <product>
     <sku>1030853</sku>
     <ean>5415245091907</ean>
     <price_lt>6</price_lt>
@@ -2636,23 +2653,6 @@
     <collection_hours_fi>72</collection_hours_fi>
   </product>
   <product>
-    <sku>6490</sku>
-    <ean>4823089361062</ean>
-    <price_lt>24.9</price_lt>
-    <price_after_discount_lt>24.9</price_after_discount_lt>
-    <price_lv>24.9</price_lv>
-    <price_after_discount_lv>24.9</price_after_discount_lv>
-    <price_ee>24.9</price_ee>
-    <price_after_discount_ee>24.9</price_after_discount_ee>
-    <price_fi>24.9</price_fi>
-    <price_after_discount_fi>24.9</price_after_discount_fi>
-    <stock>0</stock>
-    <collection_hours_lt>72</collection_hours_lt>
-    <collection_hours_lv>72</collection_hours_lv>
-    <collection_hours_ee>48</collection_hours_ee>
-    <collection_hours_fi>72</collection_hours_fi>
-  </product>
-  <product>
     <sku>6491</sku>
     <ean>4823089361161</ean>
     <price_lt>10.9</price_lt>
@@ -3241,7 +3241,7 @@
     <price_after_discount_ee>31.5</price_after_discount_ee>
     <price_fi>31.5</price_fi>
     <price_after_discount_fi>31.5</price_after_discount_fi>
-    <stock>37</stock>
+    <stock>35</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
     <collection_hours_ee>48</collection_hours_ee>
@@ -3258,7 +3258,7 @@
     <price_after_discount_ee>33.9</price_after_discount_ee>
     <price_fi>33.9</price_fi>
     <price_after_discount_fi>33.9</price_after_discount_fi>
-    <stock>12</stock>
+    <stock>8</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
     <collection_hours_ee>48</collection_hours_ee>
@@ -3292,7 +3292,7 @@
     <price_after_discount_ee>31.5</price_after_discount_ee>
     <price_fi>31.5</price_fi>
     <price_after_discount_fi>31.5</price_after_discount_fi>
-    <stock>47</stock>
+    <stock>45</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
     <collection_hours_ee>48</collection_hours_ee>
@@ -3377,7 +3377,7 @@
     <price_after_discount_ee>42.8</price_after_discount_ee>
     <price_fi>42.8</price_fi>
     <price_after_discount_fi>42.8</price_after_discount_fi>
-    <stock>13</stock>
+    <stock>12</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
     <collection_hours_ee>48</collection_hours_ee>
@@ -3411,7 +3411,7 @@
     <price_after_discount_ee>124.7</price_after_discount_ee>
     <price_fi>124.7</price_fi>
     <price_after_discount_fi>124.7</price_after_discount_fi>
-    <stock>13</stock>
+    <stock>11</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
     <collection_hours_ee>48</collection_hours_ee>
@@ -4975,7 +4975,7 @@
     <price_after_discount_ee>24</price_after_discount_ee>
     <price_fi>24</price_fi>
     <price_after_discount_fi>24</price_after_discount_fi>
-    <stock>8</stock>
+    <stock>7</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
     <collection_hours_ee>48</collection_hours_ee>
@@ -8902,7 +8902,7 @@
     <price_after_discount_ee>11</price_after_discount_ee>
     <price_fi>11</price_fi>
     <price_after_discount_fi>11</price_after_discount_fi>
-    <stock>1</stock>
+    <stock>0</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
     <collection_hours_ee>48</collection_hours_ee>
@@ -9361,7 +9361,7 @@
     <price_after_discount_ee>13.9</price_after_discount_ee>
     <price_fi>13.9</price_fi>
     <price_after_discount_fi>13.9</price_after_discount_fi>
-    <stock>2</stock>
+    <stock>1</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
     <collection_hours_ee>48</collection_hours_ee>
@@ -9463,7 +9463,7 @@
     <price_after_discount_ee>11.9</price_after_discount_ee>
     <price_fi>11.9</price_fi>
     <price_after_discount_fi>11.9</price_after_discount_fi>
-    <stock>2</stock>
+    <stock>1</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
     <collection_hours_ee>48</collection_hours_ee>
@@ -13662,7 +13662,7 @@
     <price_after_discount_ee>59.9</price_after_discount_ee>
     <price_fi>59.9</price_fi>
     <price_after_discount_fi>59.9</price_after_discount_fi>
-    <stock>13</stock>
+    <stock>12</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
     <collection_hours_ee>48</collection_hours_ee>
@@ -16535,7 +16535,7 @@
     <price_after_discount_ee>15.5</price_after_discount_ee>
     <price_fi>15.5</price_fi>
     <price_after_discount_fi>15.5</price_after_discount_fi>
-    <stock>2</stock>
+    <stock>1</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
     <collection_hours_ee>48</collection_hours_ee>
@@ -22621,7 +22621,7 @@
     <price_after_discount_ee>51</price_after_discount_ee>
     <price_fi>51</price_fi>
     <price_after_discount_fi>51</price_after_discount_fi>
-    <stock>35</stock>
+    <stock>34</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
     <collection_hours_ee>48</collection_hours_ee>
@@ -22655,7 +22655,7 @@
     <price_after_discount_ee>93</price_after_discount_ee>
     <price_fi>93</price_fi>
     <price_after_discount_fi>93</price_after_discount_fi>
-    <stock>76</stock>
+    <stock>75</stock>
     <collection_hours_lt>72</collection_hours_lt>
     <collection_hours_lv>72</collection_hours_lv>
     <collection_hours_ee>48</collection_hours_ee>
