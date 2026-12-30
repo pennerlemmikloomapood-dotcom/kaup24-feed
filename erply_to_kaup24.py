@@ -282,8 +282,17 @@ def get_all_products(session_key):
 # ANDMETE TÖÖTLEMINE
 # --------------------------------------------------------------------------
 
+# Erply tootegrupid, mis EI lähe Kaup24-sse (224 = Tellitav kaup: hind 0, ainult päringuga; omanik 30.12.2026)
+EXCLUDED_GROUP_IDS = {224}
+
+
 def is_active_and_visible(p):
-    """Ainult aktiivsed JA e-poes nähtavad tooted."""
+    """Ainult aktiivsed JA e-poes nähtavad tooted, mitte välja jäetud gruppidest."""
+    try:
+        if int(p.get("groupID") or 0) in EXCLUDED_GROUP_IDS:
+            return False
+    except (TypeError, ValueError):
+        pass
     return str(p.get("active")) == "1" and str(p.get("displayedInWebshop")) == "1"
 
 
